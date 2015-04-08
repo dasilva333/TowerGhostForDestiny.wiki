@@ -10,4 +10,4 @@ Welcome to the TowerGhostForDestiny wiki this page shows all the pending TODO su
 
 **Support Accounts linked to XBL & PSN**
 
-I have both my XBL and PSN accounts linked to my bungie.net account. When I open the app I only see my PSN characters and cannot find anyway to switch back and forth.
+> I have both my XBL and PSN accounts linked to my bungie.net account. When I open the app I only see my PSN characters and cannot find anyway to switch back and forth.
